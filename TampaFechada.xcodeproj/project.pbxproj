@@ -1,0 +1,52 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		D4F1F309CE34E44DB2FDD304 = {isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>"; };
+		73352EDFBF983BD7A34A4D72 = {isa = PBXFileSystemSynchronizedRootGroup; path = Controle; sourceTree = "<group>"; };
+		AEC034DA13318D9570F58D56 = {isa = PBXFileSystemSynchronizedRootGroup; path = Helper; sourceTree = "<group>"; };
+		84DB5F26241379A78396D4BF = {isa = PBXFileSystemSynchronizedRootGroup; path = Shared; sourceTree = "<group>"; };
+		B6A4B51B1146097A0AD1D51D = {isa = PBXFileReference; explicitFileType = "wrapper.application"; includeInIndex = 0; path = "Tampa Fechada.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA10D9DD089DF2AFEBC5ED5A = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		0248D6DB510EB0F7E9C05175 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		82A968CB662751220D4DFE2D = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B5F8FA498CBB33D03D33FBCA = {isa = PBXBuildFile; fileRef = 2C2282FAC9E88372B94692FA; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		210F1D561352E25F858A1F7B = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (B5F8FA498CBB33D03D33FBCA, ); name = "Embed Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+		16BC56A796E1004DA41CDD84 = {isa = PBXContainerItemProxy; containerPortal = 4DC844ABCCFC0D132D087C1C; proxyType = 1; remoteGlobalIDString = 612AAE0A87469B795C172DEE; remoteInfo = ctl; };
+		ABDBA6F38DC3C706D8272930 = {isa = PBXTargetDependency; target = 612AAE0A87469B795C172DEE; targetProxy = 16BC56A796E1004DA41CDD84; };
+		B890A1F0D2D9555C3D11D8A9 = {isa = PBXContainerItemProxy; containerPortal = 4DC844ABCCFC0D132D087C1C; proxyType = 1; remoteGlobalIDString = F37AD8785734B582F65F918C; remoteInfo = hlp; };
+		07C2884FB0DF7B2FD0F61C98 = {isa = PBXTargetDependency; target = F37AD8785734B582F65F918C; targetProxy = B890A1F0D2D9555C3D11D8A9; };
+		D2A57DC1D883FD21FB995169 = {isa = PBXNativeTarget; buildConfigurationList = 0D0096C4F895AD61BFC31D6E; buildPhases = (DA10D9DD089DF2AFEBC5ED5A, 0248D6DB510EB0F7E9C05175, 82A968CB662751220D4DFE2D, 210F1D561352E25F858A1F7B, ); buildRules = (); dependencies = (ABDBA6F38DC3C706D8272930, 07C2884FB0DF7B2FD0F61C98, ); fileSystemSynchronizedGroups = (D4F1F309CE34E44DB2FDD304, 84DB5F26241379A78396D4BF, ); name = "Tampa Fechada"; productName = "Tampa Fechada"; productReference = B6A4B51B1146097A0AD1D51D; productType = "com.apple.product-type.application"; };
+		72FB3ED29B4639D83EC5DB14 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = "com.pedroentringer.tampafechada"; GENERATE_INFOPLIST_FILE = "YES"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; }; name = Debug; };
+		191734982F22ABEBB64A1AE0 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = "com.pedroentringer.tampafechada"; GENERATE_INFOPLIST_FILE = "YES"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; }; name = Release; };
+		0D0096C4F895AD61BFC31D6E = {isa = XCConfigurationList; buildConfigurations = (72FB3ED29B4639D83EC5DB14, 191734982F22ABEBB64A1AE0, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		2C2282FAC9E88372B94692FA = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Controle.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		43B550207B2B98F8EEA63F19 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		3F108AF2F7D987D7AFAE9E68 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		3497CBE5146485F41320D302 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		612AAE0A87469B795C172DEE = {isa = PBXNativeTarget; buildConfigurationList = 14DE95B495FBE3F6A3F21DFF; buildPhases = (43B550207B2B98F8EEA63F19, 3F108AF2F7D987D7AFAE9E68, 3497CBE5146485F41320D302, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (73352EDFBF983BD7A34A4D72, 84DB5F26241379A78396D4BF, ); name = "Controle"; productName = "Controle"; productReference = 2C2282FAC9E88372B94692FA; productType = "com.apple.product-type.app-extension"; };
+		CDA8ABC39F80FFDFC64F2DCD = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = "com.pedroentringer.tampafechada.controle"; GENERATE_INFOPLIST_FILE = "YES"; INFOPLIST_FILE = "Config/Controle-Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = "Tampa Fechada"; CODE_SIGN_ENTITLEMENTS = "Config/Controle.entitlements"; SKIP_INSTALL = "YES"; }; name = Debug; };
+		BB8525CF47787E3C4C39C0DB = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = "com.pedroentringer.tampafechada.controle"; GENERATE_INFOPLIST_FILE = "YES"; INFOPLIST_FILE = "Config/Controle-Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = "Tampa Fechada"; CODE_SIGN_ENTITLEMENTS = "Config/Controle.entitlements"; SKIP_INSTALL = "YES"; }; name = Release; };
+		14DE95B495FBE3F6A3F21DFF = {isa = XCConfigurationList; buildConfigurations = (CDA8ABC39F80FFDFC64F2DCD, BB8525CF47787E3C4C39C0DB, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		1DEA5593A272E1A49E40C2F7 = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "com.pedroentringer.tampafechada.helper"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AFB7EF778907AE35D7406C63 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		8738D8043EB83A31665131A8 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		F37AD8785734B582F65F918C = {isa = PBXNativeTarget; buildConfigurationList = 6477ADCA06CFC27B171C1A03; buildPhases = (AFB7EF778907AE35D7406C63, 8738D8043EB83A31665131A8, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (AEC034DA13318D9570F58D56, 84DB5F26241379A78396D4BF, ); name = "Helper"; productName = "Helper"; productReference = 1DEA5593A272E1A49E40C2F7; productType = "com.apple.product-type.tool"; };
+		68A626F95CC787CDC4D795DF = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "com.pedroentringer.tampafechada.helper"; PRODUCT_BUNDLE_IDENTIFIER = "com.pedroentringer.tampafechada.helper"; PRODUCT_MODULE_NAME = "Helper"; SKIP_INSTALL = "YES"; }; name = Debug; };
+		B5735134C5F75A36DE202AAD = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "com.pedroentringer.tampafechada.helper"; PRODUCT_BUNDLE_IDENTIFIER = "com.pedroentringer.tampafechada.helper"; PRODUCT_MODULE_NAME = "Helper"; SKIP_INSTALL = "YES"; }; name = Release; };
+		6477ADCA06CFC27B171C1A03 = {isa = XCConfigurationList; buildConfigurations = (68A626F95CC787CDC4D795DF, B5735134C5F75A36DE202AAD, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		FA9139DD8B03E3F922556BF8 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = "NO"; MACOSX_DEPLOYMENT_TARGET = "26.0"; SDKROOT = "macosx"; SWIFT_VERSION = "5.0"; CODE_SIGN_STYLE = "Automatic"; CODE_SIGN_IDENTITY = "-"; MARKETING_VERSION = "1.0"; CURRENT_PROJECT_VERSION = "1"; ENABLE_HARDENED_RUNTIME = "YES"; ONLY_ACTIVE_ARCH = "YES"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		FFE2104CCFAB79205AC64460 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = "NO"; MACOSX_DEPLOYMENT_TARGET = "26.0"; SDKROOT = "macosx"; SWIFT_VERSION = "5.0"; CODE_SIGN_STYLE = "Automatic"; CODE_SIGN_IDENTITY = "-"; MARKETING_VERSION = "1.0"; CURRENT_PROJECT_VERSION = "1"; ENABLE_HARDENED_RUNTIME = "YES"; SWIFT_COMPILATION_MODE = "wholemodule"; }; name = Release; };
+		9873F885523C5B8D7C91F5AE = {isa = XCConfigurationList; buildConfigurations = (FA9139DD8B03E3F922556BF8, FFE2104CCFAB79205AC64460, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A2D94F6F2EAA545364333BD1 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Controle-Info.plist"; sourceTree = "<group>"; };
+		D97B7033376234C70FF20D54 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Controle.entitlements"; sourceTree = "<group>"; };
+		51906EA5000F9C00CBA9B84A = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "com.pedroentringer.tampafechada.helper.plist"; sourceTree = "<group>"; };
+		590680552BC58D7CCAEB7059 = {isa = PBXGroup; children = (A2D94F6F2EAA545364333BD1, D97B7033376234C70FF20D54, 51906EA5000F9C00CBA9B84A, ); path = Config; sourceTree = "<group>"; };
+		F82C06BF29B68F0EB5A72E1D = {isa = PBXGroup; children = (B6A4B51B1146097A0AD1D51D, 2C2282FAC9E88372B94692FA, 1DEA5593A272E1A49E40C2F7, ); name = Products; sourceTree = "<group>"; };
+		63A9F0EA7BB98050796B649E = {isa = PBXGroup; children = (D4F1F309CE34E44DB2FDD304, 73352EDFBF983BD7A34A4D72, AEC034DA13318D9570F58D56, 84DB5F26241379A78396D4BF, 590680552BC58D7CCAEB7059, F82C06BF29B68F0EB5A72E1D, ); sourceTree = "<group>"; };
+		4DC844ABCCFC0D132D087C1C = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; }; buildConfigurationList = 9873F885523C5B8D7C91F5AE; developmentRegion = "pt-BR"; hasScannedForEncodings = 0; knownRegions = ("pt-BR", Base, ); mainGroup = 63A9F0EA7BB98050796B649E; preferredProjectObjectVersion = 77; productRefGroup = F82C06BF29B68F0EB5A72E1D; projectDirPath = ""; projectRoot = ""; targets = (D2A57DC1D883FD21FB995169, 612AAE0A87469B795C172DEE, F37AD8785734B582F65F918C, ); };
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C;
+}
